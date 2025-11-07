@@ -1,0 +1,2 @@
+# contador
+Contabilidad automatica
